@@ -1,0 +1,11 @@
+{
+    "watchFolder": "C:\\Users\\mahaj\\Downloads\\PowerShell-File-Converter-master\\PowerShell-File-Converter-Pro\\watch",
+    "logFile": "C:\\Users\\mahaj\\Downloads\\PowerShell-File-Converter-master\\PowerShell-File-Converter-Pro\\engine\\FileFlow.log",
+    "libreOfficePath": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+    "processedPdfFolder": "C:\\Users\\mahaj\\Downloads\\PowerShell-File-Converter-master\\PowerShell-File-Converter-Pro\\processed\\pdf",
+    "processedDocxFolder": "C:\\Users\\mahaj\\Downloads\\PowerShell-File-Converter-master\\PowerShell-File-Converter-Pro\\processed\\docx",
+    "failedFolder": "C:\\Users\\mahaj\\Downloads\\PowerShell-File-Converter-master\\PowerShell-File-Converter-Pro\\failed",
+    "scanIntervalSec": 15,
+    "maxRetries": 5,
+    "retryDelaySec": 5
+}

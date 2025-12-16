@@ -1,0 +1,20 @@
+# Service Runtime Directories
+watch/*
+processed/*
+failed/*
+!watch/.gitkeep
+!processed/.gitkeep
+!failed/.gitkeep
+
+# Logs
+*.log
+engine/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor/System
+.vscode/
+.DS_Store
+Thumbs.db
