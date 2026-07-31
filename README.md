@@ -69,8 +69,8 @@ FileFlowPro/
 
 ## Team
 
--   **Adil mahajan
--   **Tavishi Amla
--   **Gourav Sharma
+-   **Adil mahajan**
+-   **Tavishi Amla**
+-   **Gourav Sharma**
 ---
 *Built with PowerShell & Python*
