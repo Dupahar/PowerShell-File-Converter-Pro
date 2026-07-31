@@ -67,5 +67,10 @@ FileFlowPro/
 -   **No Notifications?** Ensure "Focus Assist" is off in Windows Settings.
 -   **PDF conversion failed?** Ensure `ocrmypdf` is installed and accessible.
 
+## Team
+
+-   **Adil mahajan
+-   **Tavishi Amla
+-   **Gourav Sharma
 ---
 *Built with PowerShell & Python*
